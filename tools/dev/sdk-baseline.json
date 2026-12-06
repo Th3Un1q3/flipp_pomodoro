@@ -8,8 +8,8 @@
         },
         "unleashed": {
             "baseline_api": "88.26",
-            "firmware_version": "unlshd-095",
-            "api": "88.26"
+            "firmware_version": "unlshd-096",
+            "api": "88.30"
         }
     }
 }
